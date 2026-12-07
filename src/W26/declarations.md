@@ -188,7 +188,7 @@ extern const variable: int;
 
 ## Attributes
 
-By default, Wlang functions undergo name mangling during compilation to prevent symbol collisions across modules and structs. To preserve the exact symbol name in the generated object file (e.g., for C interoperability), use the `@no_mangle` attribute:
+By default, functions, global variables, and struct methods are handled with names during compilation to avoid symbol collisions between modules and types. To preserve the exact symbol name in the generated object file (e.g., for C interoperability), use the `@no_mangle` attribute:
 > The `main` function is not subject to name mangling.
 
 ```c
