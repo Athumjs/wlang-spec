@@ -75,9 +75,9 @@ The allowed escape sequences are:
 + `\"` - Double quote (accepted only if they are within strings or templates).
 + `\'` - Single quote (accepted only if they are within chars).
 + `\0` - Null character.
-+ '\e' - Escape character.
-+ '\033' - Escape character in octal.
-+ '\xHH' - Arbitrary byte given by two hexadecimal digits.
++ `\e` - Escape character.
++ `\033` - Escape character in octal.
++ `\xHH` - Arbitrary byte given by two hexadecimal digits.
 
 ## Assignments, Operators & Symbols
 
