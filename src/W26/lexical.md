@@ -68,13 +68,16 @@ Characters are formed using single quotes and can contain only a single letter o
 Strings are formed using double quotes and can contain various characters, as well as escape sequences.
 String interpolation, or string templates, are formed using a `$` symbol and double quotes; they behave identically to regular strings, with the exception that you can include expressions within `{}`.
 The allowed escape sequences are:
-+ `\n`.
-+ `\t`.
-+ `\r`.
-+ `\\`.
-+ `\"` - accepted only if they are within strings or templates.
-+ `\'` - accepted only if they are within chars.
-+ `\0`.
++ `\n` - Newline (line feed).
++ `\t` - Horizontal tab.
++ `\r` - Carriage return.
++ `\\` - Backslash.
++ `\"` - Double quote (accepted only if they are within strings or templates).
++ `\'` - Single quote (accepted only if they are within chars).
++ `\0` - Null character.
++ '\e' - Escape character.
++ '\033' - Escape character in octal.
++ '\xHH' - Arbitrary byte given by two hexadecimal digits.
 
 ## Assignments, Operators & Symbols
 
